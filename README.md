@@ -7,24 +7,31 @@
 [<img src="https://img.shields.io/badge/facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white">]()
 [<img src="https://img.shields.io/badge/gmail-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white">](mailto:isaquedeco@gmail.com)
 
-👨🏻‍💻 Back-End JAVA ☕
+👨🏻‍💻 Back-End | .NET & Java ☕
 
-👨‍🎓 Análise e Desenvolvimento de Sistemas na [Faculdade ENIAC](https://www.eniac.com.br/faculdade)
-
-👨‍🎓 Desenvolvedor Web Java na [Generation Brasil](https://brazil.generation.org/)
-
-💼 Desenvolvedor Back-End na [Topaz](https://www.topazevolution.com/)
+Desenvolvedor Back-end, com sólida base técnica, forte capacidade de aprendizado e paixão por criar soluções intuitivas e funcionais.
 
 ## Sobre mim
 
-- 🏠 Moro no Vila Matilte, SP, Brasil
-- 🌎 Nasci no município Taboão da Serra, São Paulo
-- 🌱 Estudando bastante para virar um bom dev Java
-- :books: Atualmente estou focado na especialização Spring REST da [AlgaWorks](https://www.algaworks.com/)
-- 🎬 Apreciador de filmes, desenhos e cultura nerd ⛩
-- 🎮 Adoro jogar FPS
-- 🎧 Qual desenvolvedor não adora ouvir uma boa musica? 🤘🏼<br />
-- 📈 A melhor maneira de aprender é ensinando! Por isso gosto de contribuir! 😎<br />
+💻 **Experiência Profissional**
+
+Atuo há mais de 3 anos com desenvolvimento de software, com experiência em Java, Spring Boot e linguagem 4GL, sendo responsável por soluções críticas em sistemas bancários na [Topaz](https://www.xpi.com.br/). Tenho perfil proativo, colaborativo e voltado à entrega de valor — sempre buscando compreender o contexto completo dos desafios técnicos.
+
+🚀 **Transição Tecnológica**
+
+Atualmente estou migrando meu foco para o ecossistema .NET, com ênfase em C#, desenvolvimento de APIs REST, Entity Framework e arquitetura moderna de aplicações. Tenho dedicado meu tempo a estudos práticos e projetos pessoais para aprofundar meus conhecimentos na stack Microsoft e ampliar minha atuação profissional como desenvolvedor .NET.
+
+🎓 **Formação Acadêmica**
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas pela [Faculdade ENIAC](https://www.eniac.com.br/faculdade). Também concluí o curso "Especialista Spring REST" da [AlgaWorks](https://www.algaworks.com/), com foco em APIs seguras, escaláveis e bem documentadas.
+
+🌍 **Idiomas**
+
+Inglês técnico (leitura) | Espanhol básico – ICUB Instituto de Cultura Uruguaio-Brasileño.
+
+📌 **Oportunidades**
+
+Aberto a oportunidades como Desenvolvedor Back-end ou Full-stack, com foco em tecnologias modernas como C#, .NET e Java.
 
 ## Status e Estatística
 
