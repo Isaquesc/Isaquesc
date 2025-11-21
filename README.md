@@ -15,7 +15,7 @@ Desenvolvedor Back-end, com sólida base técnica, forte capacidade de aprendiza
 
 💻 **Experiência Profissional**
 
-Atuo há mais de 3 anos com desenvolvimento de software, com experiência em Java, Spring Boot e linguagem 4GL, sendo responsável por soluções críticas em sistemas bancários na [Topaz](https://www.xpi.com.br/). Tenho perfil proativo, colaborativo e voltado à entrega de valor — sempre buscando compreender o contexto completo dos desafios técnicos.
+Com sólida experiência em desenvolvimento de software, trabalhei na [Topaz](https://www.xpi.com.br/) com soluções críticas em sistemas bancários, utilizando Java, Spring Boot e linguagem 4GL. Atualmente integro o time da [XP](https://www.xpi.com.br/), onde continuo desenvolvendo aplicações robustas e escaláveis. Tenho perfil proativo, colaborativo e voltado à entrega de valor, sempre buscando compreender o contexto completo dos desafios técnicos e contribuir com soluções de impacto.
 
 🚀 **Transição Tecnológica**
 
